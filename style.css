@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #400000;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    text-align: center;
+    padding: 2rem;
+    background-color: #f8f8f8;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+.comenzar {
+    cursor: pointer;
+    display: inline-block;
+    margin-left: 10px;
+    font-size: 1.5rem;
+}
+
+#timeline {
+    max-width: 600px;
+    margin: 2rem auto;
+}
+
+.year {
+    font-weight: bold;
+    margin-top: 1rem;
+}
